@@ -1,4 +1,4 @@
-# Source-Free Low-Light Image Enhancement via Counterfactual-Inspired and Lighting Debiasing (Under review)
+# Source-Free Low-Light Image Enhancement via Counterfactual-Inspired and Lighting Debiasing
 
 ~~**Note:** As the paper is currently under major revision minor revision (TCSVT 26), only the inference code is released. The complete training code will be made publicly available upon acceptance.~~
 
